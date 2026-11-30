@@ -19,7 +19,24 @@ void CatalogManager::LoadAllTablesFromDisk() {
     */
 }
 
-void CatalogManager::LoadSampleTableInMemory() {}
+/*
+    For each page, we need to have the schema of the data
+    Have the TYPE and LENGTH so we can calculate each byte
+    For now we store this schema in memory, in the future can store in the table itself
+    Like a CatalogTable
+    READ: Read the page, we need to know the offset, how long is each data
+*/ 
+void CatalogManager::LoadSampleTableInMemory() {
+    /** 
+        How to store this in memory? Preferbly store in HashMap so we can get it in O(1) time
+        How to read this and process the bytes?
+        For reading, we need to know each column in a record what is the length? 
+        I store it as an array? how about the column name?
+        I need to store it in memory, how about 2 arrays?
+    **/
+
+
+}
 
 bool CatalogManager::CreateTable(const std::string& table_name, const std::vector<Column>& columns,
                                  uint16_t root_page_id) {
