@@ -4,7 +4,6 @@
 #include <unistd.h>
 
 #include <cstring>
-#include <ios>
 #include <stdexcept>
 
 #include "common/constants.hpp"

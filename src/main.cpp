@@ -1,10 +1,8 @@
 #include <cstring>
 #include <iostream>
-#include <vector>
 
 #include "catalog/CatalogManager.hpp"
 #include "common/constants.hpp"
-#include "page/SlottedPage.hpp"
 #include "storage/DiskManager.hpp"
 
 void testFunctionToAddBytes(DiskManager& disk_m, const char* page_buffer) {
